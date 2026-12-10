@@ -2,7 +2,7 @@
 
 2014 – Presente
 
-Construido y evolucionado de forma continua desde 2014, este lab personal está centrado en infraestructura self-hosted, automatización, flujos asistidos por IA e integraciones avanzadas de smart home. Con el tiempo, se ha convertido en un entorno real usado para experimentar con virtualización, contenedores, almacenamiento, monitoreo, backup, identidad, redes, herramientas LLM locales, flujos basados en agentes e integraciones personalizadas. También incluye pequeñas aplicaciones utilitarias y pipelines de automatización diseñados para responder a necesidades prácticas, con un fuerte foco en la fiabilidad, la autonomía y el mantenimiento a largo plazo.
+Construido y evolucionado de forma continua desde 2014, este lab personal está centrado en infraestructura self-hosted, automatización, flujos asistidos por IA e integraciones avanzadas de smart home. Con el tiempo, se ha convertido en un entorno real usado para experimentar con virtualización, contenedores, almacenamiento, monitoreo, backup, identidad, redes, herramientas LLM locales, flujos basados en agentes e integraciones personalizadas. También incluye pequeñas aplicaciones utilitarias y pipelines de automatización diseñados para resolver necesidades prácticas, con un fuerte foco en la fiabilidad, la autonomía y el mantenimiento a largo plazo.
 
 ## Infraestructura
 
